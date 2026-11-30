@@ -17569,7 +17569,7 @@
         },
         {
           "id": "xbbk50l",
-          "name": "NDN - RespondIO",
+          "name": "NDN - GO HIGH LEVEL",
           "color": "#16a34a",
           "rate": null,
           "billable": true,
@@ -19048,14 +19048,10 @@
     "priorityDate": "2026-10-12"
   },
   "meta": {
-    "updatedAt": 1796045439021,
+    "updatedAt": 1796047007272,
     "dirtyPeople": [],
     "safePublishVersion": 2,
     "publishReceipts": [
-      {
-        "id": "45481f34c41d4272bd35c154ce5b341b",
-        "at": 1795079935698
-      },
       {
         "id": "a8e12336c8ef445c84bc359b6c09253c",
         "at": 1795079956140
@@ -19307,6 +19303,10 @@
       {
         "id": "9ba11de45d534a1c9da101b3254ec0c4",
         "at": 1796045439021
+      },
+      {
+        "id": "6dd2233b69b04d20941309632969839c",
+        "at": 1796047007272
       }
     ]
   }
