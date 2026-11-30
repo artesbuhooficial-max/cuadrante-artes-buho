@@ -19018,6 +19018,15 @@
       "deadline": "2026-11-24",
       "status": "pend",
       "created": 1795514837430
+    },
+    {
+      "id": "xfv7q86",
+      "text": "Reunión Interna de Equipo",
+      "owner": "xasd2wb",
+      "orderedBy": "empresa",
+      "deadline": "2026-11-30",
+      "status": "pend",
+      "created": 1796047037996
     }
   ],
   "milestones": [],
@@ -19072,14 +19081,10 @@
     "priorityDate": "2026-10-12"
   },
   "meta": {
-    "updatedAt": 1796047026719,
+    "updatedAt": 1796047046843,
     "dirtyPeople": [],
     "safePublishVersion": 2,
     "publishReceipts": [
-      {
-        "id": "8c88728d10004e1eb000f413b767c972",
-        "at": 1795082700450
-      },
       {
         "id": "8d3b745f40f84e9381b70a5f4e2d74dc",
         "at": 1795082722816
@@ -19331,6 +19336,10 @@
       {
         "id": "58391a023e4d485b9456e1817b7376f5",
         "at": 1796047026719
+      },
+      {
+        "id": "d661ff6c9582475a8cc8901df2e4c256",
+        "at": 1796047046843
       }
     ]
   }
