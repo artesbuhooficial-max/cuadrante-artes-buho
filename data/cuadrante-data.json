@@ -4059,6 +4059,30 @@
           },
           "4-29": {
             "p": "xghl2612"
+          },
+          "4-34": {
+            "p": "xghl2612"
+          },
+          "4-35": {
+            "p": "xghl2612"
+          },
+          "4-36": {
+            "p": "xa3kx1b"
+          },
+          "4-37": {
+            "p": "xa3kx1b"
+          },
+          "4-38": {
+            "p": "p6"
+          },
+          "4-39": {
+            "p": "p6"
+          },
+          "4-40": {
+            "p": "p6"
+          },
+          "4-41": {
+            "p": "p6"
           }
         }
       },
@@ -5172,6 +5196,148 @@
           "created": 1793970992777,
           "actualHours": 0.5,
           "workNotes": "Propuesta de QR con dominio controlado por Artes Búho para cambiar el destino futuro sin sustituir el vinilo. QR final aún no generado ni impreso. Herramientas: análisis de dominios y redirecciones."
+        },
+        {
+          "id": "x4m3tl8",
+          "date": "2026-11-25",
+          "title": "Automatización de vídeos para redes sociales y edición con Miriam",
+          "estimatedHours": 3,
+          "progress": 50,
+          "done": false,
+          "order": 0,
+          "created": 1795865049297,
+          "actualHours": 3
+        },
+        {
+          "id": "ximw8gy",
+          "date": "2026-11-23",
+          "title": "Leads de Bella Bestia en Respond.io",
+          "estimatedHours": 2,
+          "progress": 100,
+          "done": true,
+          "order": 0,
+          "created": 1795865088879,
+          "workNotes": "Cruce de 22 filas de Meta; 12 altas nuevas recibieron la plantilla aprobada. Último estado: 2 leídos, 3 entregados, 6 pendientes de entrega y 1 fallido. Sin reenvíos. Dificultad: ficha antigua con identidad ambigua. Herramientas: Meta y Respond.io."
+        },
+        {
+          "id": "xbqvqhm",
+          "date": "2026-11-23",
+          "title": "Presentación de alianza de Artes Búho",
+          "estimatedHours": 2,
+          "progress": 100,
+          "done": true,
+          "order": 1,
+          "created": 1795865089841
+        },
+        {
+          "id": "xr2d4yu",
+          "date": "2026-11-23",
+          "title": "Reunión sobre comunidades de artistas",
+          "estimatedHours": 1,
+          "progress": 100,
+          "done": true,
+          "order": 2,
+          "created": 1795865090758
+        },
+        {
+          "id": "x62qudj",
+          "date": "2026-11-24",
+          "title": "Migración del CRM y WhatsApp de Noches de Neón",
+          "estimatedHours": 3,
+          "progress": 100,
+          "done": true,
+          "order": 0,
+          "created": 1795865108710
+        },
+        {
+          "id": "xj82e20",
+          "date": "2026-11-24",
+          "title": "Cuadrante integrado en GoHighLevel",
+          "estimatedHours": 1.5,
+          "progress": 100,
+          "done": true,
+          "order": 1,
+          "created": 1795865109676
+        },
+        {
+          "id": "x7z77c6",
+          "date": "2026-11-24",
+          "title": "Plantilla de seguimiento de bodas",
+          "estimatedHours": 0.5,
+          "progress": 0,
+          "done": false,
+          "order": 2,
+          "created": 1795865110589
+        },
+        {
+          "id": "x5rczqv",
+          "date": "2026-11-25",
+          "title": "Depuración y traspaso comercial a Daniel",
+          "estimatedHours": 4,
+          "progress": 100,
+          "done": true,
+          "order": 1,
+          "created": 1795865122408
+        },
+        {
+          "id": "x3ot0qq",
+          "date": "2026-11-25",
+          "title": "Prueba de enrutamiento de WhatsApp",
+          "estimatedHours": 1.5,
+          "progress": 0,
+          "done": false,
+          "order": 2,
+          "created": 1795865123379
+        },
+        {
+          "id": "xm514nv",
+          "date": "2026-11-26",
+          "title": "Automatización de avisos de bodas",
+          "estimatedHours": 2,
+          "progress": 0,
+          "done": false,
+          "order": 0,
+          "created": 1795865136952
+        },
+        {
+          "id": "xppu8jd",
+          "date": "2026-11-26",
+          "title": "Factura de noviembre y administración",
+          "estimatedHours": 1.5,
+          "progress": 100,
+          "done": true,
+          "order": 1,
+          "created": 1795865137595
+        },
+        {
+          "id": "x2lvr9u",
+          "date": "2026-11-27",
+          "title": "Historial y cartera comercial de Daniel",
+          "estimatedHours": 3,
+          "progress": 100,
+          "done": true,
+          "order": 0,
+          "created": 1795865138544
+        },
+        {
+          "id": "x62tr21",
+          "date": "2026-11-27",
+          "title": "Hojas de ruta y calendario de producción",
+          "estimatedHours": 3,
+          "progress": 0,
+          "done": false,
+          "order": 1,
+          "created": 1795865139451
+        },
+        {
+          "id": "xbbe2ce",
+          "date": "2026-11-27",
+          "title": "Organización del equipo y cuadrante",
+          "estimatedHours": 1.5,
+          "progress": 100,
+          "done": true,
+          "order": 2,
+          "created": 1795865140110
         }
       ]
     },
@@ -19344,14 +19510,10 @@
     "priorityDate": "2026-10-12"
   },
   "meta": {
-    "updatedAt": 1796299341247,
+    "updatedAt": 1796401151360,
     "dirtyPeople": [],
     "safePublishVersion": 2,
     "publishReceipts": [
-      {
-        "id": "3b3dc862e21f46db9ce8842a56f8e4a7",
-        "at": 1795170015702
-      },
       {
         "id": "4f7d8f897374474085e68c98b8232025",
         "at": 1795170042089
@@ -19603,6 +19765,10 @@
       {
         "id": "dce659b415ac4192b5ea6698ca56c864",
         "at": 1796299341247
+      },
+      {
+        "id": "f2376b2262a94f03abfeb3d04e7acd6c",
+        "at": 1796401151360
       }
     ]
   }
